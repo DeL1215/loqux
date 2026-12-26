@@ -87,15 +87,13 @@ Choose a general framework instead if you need phone or browser clients, many mo
 ## Installation
 
 ```bash
-git clone https://github.com/DeL1215/loqux.git
-cd loqux
-pip install -e ".[devices]"
+pip install https://github.com/DeL1215/loqux/archive/refs/heads/main.zip
 ```
 
 > [!NOTE]
-> Loqux is not on PyPI yet. Until the first release, install it from source as above.
+> Loqux is not on PyPI yet. Until the first release, install it from GitHub as above.
 
-You need Python 3.11 or newer, an [Anthropic API key](https://console.anthropic.com/), and an [ElevenLabs API key](https://elevenlabs.io/app/settings/api-keys); both services charge by usage. The `devices` extra adds the microphone, speaker, and camera; leave it out if you only use text or bring your own audio. On Linux, also run `sudo apt install libportaudio2`.
+You need Python 3.11 or newer, an [Anthropic API key](https://console.anthropic.com/), and an [ElevenLabs API key](https://elevenlabs.io/app/settings/api-keys); both services charge by usage. On Linux, also run `sudo apt install libportaudio2`.
 
 Loqux runs on Windows and Linux, including ARM single-board computers. macOS has not been tested yet.
 
@@ -195,7 +193,7 @@ List your devices with `loqux devices`, then choose them by number or part of th
 </details>
 
 <details>
-<summary><b><code>sounddevice is required</code>, or a PortAudio error on Linux</b></summary>
+<summary><b>A PortAudio error on Linux</b></summary>
 
 Run `sudo apt install libportaudio2`. If the message says the audio service cannot be reached, start it with `pulseaudio --start`, or `systemctl --user start pipewire pipewire-pulse` on systems that use PipeWire.
 

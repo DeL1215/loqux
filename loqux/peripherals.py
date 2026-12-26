@@ -15,7 +15,7 @@ Your own device needs no base class, only these methods (plain def or async def;
                 clear() drops audio not yet heard; called when a reply is interrupted.
     camera      capture() -> Image, JPEG bytes, or None; open(), close() optional
 
-The local devices need pip install "loqux[devices]" (on Linux also apt install libportaudio2).
+On Linux, the microphone and speaker also need the PortAudio library: apt install libportaudio2.
 """
 from __future__ import annotations
 
@@ -35,7 +35,6 @@ log = logging.getLogger(__name__)
 
 ECHO_TAIL_S = 0.15       # extra wait after playback for room echo to die down
 CAMERA_WARMUP_S = 1.0    # frames in the first second after opening are skipped (often black)
-DEVICES_HINT = 'pip install "loqux[devices]"'
 
 
 class _Default:
@@ -53,20 +52,15 @@ class NoCamera(RuntimeError):
 def _sd():
     try:
         import sounddevice
-    except (ImportError, OSError) as e:
-        raise RuntimeError(
-            f"sounddevice is required: {DEVICES_HINT} (on Linux also: apt install libportaudio2)"
-        ) from e
+    except OSError as e:   # the PortAudio library is missing; only Linux does not include it
+        raise RuntimeError("The PortAudio library is missing. Run: sudo apt install libportaudio2") from e
     except Exception as e:   # PortAudioError: installed, but the sound system does not respond
         raise RuntimeError(f"Cannot reach the system's audio service; is it running? ({e})") from e
     return sounddevice
 
 
 def _cv2():
-    try:
-        import cv2
-    except ImportError as e:
-        raise RuntimeError(f"OpenCV is required for the camera: {DEVICES_HINT}") from e
+    import cv2
     try:   # OpenCV prints a warning for every camera it cannot open; Loqux reports that itself
         cv2.utils.logging.setLogLevel(cv2.utils.logging.LOG_LEVEL_ERROR)
     except AttributeError:

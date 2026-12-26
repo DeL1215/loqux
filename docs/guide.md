@@ -207,8 +207,6 @@ agent = VoiceAgent(prompt="...", peripherals=devices)
 
 If a microphone or speaker does not support 16 kHz audio (many USB microphones only support 44.1 or 48 kHz), Loqux converts the sample rate automatically. The camera is opened when the agent starts and read continuously, so a picture is ready the moment it is needed.
 
-The devices need the `devices` extra: `pip install "loqux[devices]"`.
-
 ### Your Own Devices
 
 Each of `microphone`, `speaker`, and `camera` also takes your own object, so audio and pictures can come from anywhere: a web page, a phone, or a robot's video stream. Replace only the device you need; the others stay as they are.
