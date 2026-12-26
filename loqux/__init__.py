@@ -1,6 +1,6 @@
 """Loqux: voice agents that can act, from desktop assistants to robots."""
 
-__version__ = "0.1.0"
+__version__ = "0.1.0b1"
 
 from .agent import VoiceAgent
 from .config import ConfigError, McpServer, OutputConfig, TurnConfig

@@ -1,15 +1,15 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/hero-dark.svg">
-    <img src="docs/images/hero-light.svg" alt="Loqux: the fast way to build voice agents that see, speak, and act." width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DeL1215/loqux/main/docs/images/hero-dark.svg">
+    <img src="https://raw.githubusercontent.com/DeL1215/loqux/main/docs/images/hero-light.svg" alt="Loqux: the fast way to build voice agents that see, speak, and act." width="100%">
   </picture>
 </p>
 
 <p align="center">
   <b>English</b> ·
-  <a href="README.zh-TW.md">繁體中文</a> ·
-  <a href="README.zh-CN.md">简体中文</a> ·
-  <a href="README.ja.md">日本語</a>
+  <a href="https://github.com/DeL1215/loqux/blob/main/README.zh-TW.md">繁體中文</a> ·
+  <a href="https://github.com/DeL1215/loqux/blob/main/README.zh-CN.md">简体中文</a> ·
+  <a href="https://github.com/DeL1215/loqux/blob/main/README.ja.md">日本語</a>
 </p>
 
 <p align="center">
@@ -19,15 +19,15 @@
 
 <p align="center">
   <a href="https://www.python.org/"><img src="https://img.shields.io/badge/python-3.11%2B-57606a?style=flat-square&labelColor=24292f" alt="Python 3.11+"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-57606a?style=flat-square&labelColor=24292f" alt="License: Apache 2.0"></a>
-  <a href="#project-status"><img src="https://img.shields.io/badge/status-alpha-3563e0?style=flat-square&labelColor=24292f" alt="Status: alpha"></a>
+  <a href="https://github.com/DeL1215/loqux/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-57606a?style=flat-square&labelColor=24292f" alt="License: Apache 2.0"></a>
+  <a href="#project-status"><img src="https://img.shields.io/badge/status-beta-3563e0?style=flat-square&labelColor=24292f" alt="Status: beta"></a>
 </p>
 
 <p align="center">
   <a href="#quick-start"><b>Quick Start</b></a> ·
-  <a href="docs/guide.md"><b>Guide</b></a> ·
-  <a href="docs/reference.md"><b>Reference</b></a> ·
-  <a href="examples/"><b>Examples</b></a>
+  <a href="https://github.com/DeL1215/loqux/blob/main/docs/guide.md"><b>Guide</b></a> ·
+  <a href="https://github.com/DeL1215/loqux/blob/main/docs/reference.md"><b>Reference</b></a> ·
+  <a href="https://github.com/DeL1215/loqux/tree/main/examples"><b>Examples</b></a>
 </p>
 
 Give your robot a voice, or build an AI assistant for your desk. Loqux turns a microphone, a speaker, and a camera into a voice agent that can talk, see, and run your Python code. Every step streams, so it starts speaking as soon as the first sentence of its answer is ready. The models run in the cloud, so a laptop or a small single-board computer is enough.
@@ -59,27 +59,27 @@ Say *"go forward one meter"*. Pixel answers out loud, *"Okay, moving forward one
 
 <table>
   <tr>
-    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/icons/camera-dark.svg"><img src="docs/images/icons/camera-light.svg" width="20" height="20" align="absmiddle" alt=""></picture> <b>It sees</b><br>Each thing you say is sent with a picture of the moment, so it can answer questions about what is in front of it.</td>
-    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/icons/terminal-dark.svg"><img src="docs/images/icons/terminal-light.svg" width="20" height="20" align="absmiddle" alt=""></picture> <b>It acts</b><br>Typed Python functions become commands Claude can call, in the background or waiting for a result.</td>
+    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DeL1215/loqux/main/docs/images/icons/camera-dark.svg"><img src="https://raw.githubusercontent.com/DeL1215/loqux/main/docs/images/icons/camera-light.svg" width="20" height="20" align="absmiddle" alt=""></picture> <b>It sees</b><br>Each thing you say is sent with a picture of the moment, so it can answer questions about what is in front of it.</td>
+    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DeL1215/loqux/main/docs/images/icons/terminal-dark.svg"><img src="https://raw.githubusercontent.com/DeL1215/loqux/main/docs/images/icons/terminal-light.svg" width="20" height="20" align="absmiddle" alt=""></picture> <b>It acts</b><br>Typed Python functions become commands Claude can call, in the background or waiting for a result.</td>
   </tr>
   <tr>
-    <td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/icons/speech-dark.svg"><img src="docs/images/icons/speech-light.svg" width="20" height="20" align="absmiddle" alt=""></picture> <b>It knows when you have finished</b><br>The speech recognition service decides from what was said, not only from a pause.</td>
-    <td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/icons/microphone-dark.svg"><img src="docs/images/icons/microphone-light.svg" width="20" height="20" align="absmiddle" alt=""></picture> <b>It listens on your terms</b><br>All the time, or started from your own code: a button, a wake word, anything.</td>
+    <td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DeL1215/loqux/main/docs/images/icons/speech-dark.svg"><img src="https://raw.githubusercontent.com/DeL1215/loqux/main/docs/images/icons/speech-light.svg" width="20" height="20" align="absmiddle" alt=""></picture> <b>It knows when you have finished</b><br>The speech recognition service decides from what was said, not only from a pause.</td>
+    <td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DeL1215/loqux/main/docs/images/icons/microphone-dark.svg"><img src="https://raw.githubusercontent.com/DeL1215/loqux/main/docs/images/icons/microphone-light.svg" width="20" height="20" align="absmiddle" alt=""></picture> <b>It listens on your terms</b><br>All the time, or started from your own code: a button, a wake word, anything.</td>
   </tr>
   <tr>
-    <td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/icons/plug-dark.svg"><img src="docs/images/icons/plug-light.svg" width="20" height="20" align="absmiddle" alt=""></picture> <b>It uses online tools</b><br>Connect remote <a href="https://modelcontextprotocol.io/">MCP</a> servers for search, weather, and other services.</td>
-    <td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/icons/globe-dark.svg"><img src="docs/images/icons/globe-light.svg" width="20" height="20" align="absmiddle" alt=""></picture> <b>It speaks your language</b><br>Any language the speech services support.</td>
+    <td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DeL1215/loqux/main/docs/images/icons/plug-dark.svg"><img src="https://raw.githubusercontent.com/DeL1215/loqux/main/docs/images/icons/plug-light.svg" width="20" height="20" align="absmiddle" alt=""></picture> <b>It uses online tools</b><br>Connect remote <a href="https://modelcontextprotocol.io/">MCP</a> servers for search, weather, and other services.</td>
+    <td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DeL1215/loqux/main/docs/images/icons/globe-dark.svg"><img src="https://raw.githubusercontent.com/DeL1215/loqux/main/docs/images/icons/globe-light.svg" width="20" height="20" align="absmiddle" alt=""></picture> <b>It speaks your language</b><br>Any language the speech services support.</td>
   </tr>
 </table>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="docs/images/pipeline-dark.svg">
-    <img src="docs/images/pipeline-light.svg" alt="A camera and a microphone feed a vision language model; it speaks through text to speech and a speaker, runs actions, and can call online tools." width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DeL1215/loqux/main/docs/images/pipeline-dark.svg">
+    <img src="https://raw.githubusercontent.com/DeL1215/loqux/main/docs/images/pipeline-light.svg" alt="A camera and a microphone feed a vision language model; it speaks through text to speech and a speaker, runs actions, and can call online tools." width="100%">
   </picture>
 </p>
 
-Claude is the brain; speech recognition and synthesis come from ElevenLabs. [How It Works](docs/how-it-works.md) explains each step.
+Claude is the brain; speech recognition and synthesis come from ElevenLabs. [How It Works](https://github.com/DeL1215/loqux/blob/main/docs/how-it-works.md) explains each step.
 
 ## Why Loqux
 
@@ -95,11 +95,8 @@ Choose a general framework instead if you need phone or browser clients, many mo
 ## Installation
 
 ```bash
-pip install https://github.com/DeL1215/loqux/archive/refs/heads/main.zip
+pip install loqux
 ```
-
-> [!NOTE]
-> This installs the latest version from GitHub. Loqux is not on PyPI yet.
 
 You need Python 3.11 or newer, an [Anthropic API key](https://console.anthropic.com/), and an [ElevenLabs API key](https://elevenlabs.io/app/settings/api-keys); both services charge by usage. On Linux, also run `sudo apt install libportaudio2`.
 
@@ -114,7 +111,7 @@ loqux run        # talk to it
 ```
 
 <p align="center">
-  <img src="docs/images/terminal.png" alt="The terminal after loqux run: the Loqux portrait in colored text, then an example conversation. You: What am I holding? Assistant: A blue coffee mug, and it looks empty. Time for a refill?" width="720">
+  <img src="https://raw.githubusercontent.com/DeL1215/loqux/main/docs/images/terminal.png" alt="The terminal after loqux run: the Loqux portrait in colored text, then an example conversation. You: What am I holding? Assistant: A blue coffee mug, and it looks empty. Time for a refill?" width="720">
 </p>
 
 With `loqux run`, just start speaking. It replies out loud and prints both sides of the conversation. Press Enter while it is speaking to stop the answer, or at any other time to pause and resume listening. Press Ctrl+C to quit. Use `loqux devices` to list your devices and `loqux run --microphone USB --camera 1` to choose them, or `--camera none` to leave the camera off.
@@ -135,7 +132,7 @@ agent.open(keep_open=True)
 agent.run()
 ```
 
-Loqux only listens after you call `open()`. With `keep_open=True` it keeps listening until you call `close()`; without it, it stops after one sentence or question, which suits a push-to-talk button. See [Listening and stopping](docs/guide.md#listening-and-stopping) for buttons, wake words, and interrupting.
+Loqux only listens after you call `open()`. With `keep_open=True` it keeps listening until you call `close()`; without it, it stops after one sentence or question, which suits a push-to-talk button. See [Listening and stopping](https://github.com/DeL1215/loqux/blob/main/docs/guide.md#listening-and-stopping) for buttons, wake words, and interrupting.
 
 `Peripherals` are the devices it hears, speaks, and sees through. Choose them by name or number, such as `Peripherals(microphone="USB", camera=1)`; `Peripherals.list()` shows what is available.
 
@@ -143,7 +140,7 @@ Claude Haiku 5.5 answers by default because it is fast. Pass `llm=AnthropicLLM(m
 
 ### Actions
 
-Claude learns what each command does from its type hints and docstring, so describe units and limits there. Commands are offered only when `mode="voice_control"`; the default, `mode="voice_only"`, is conversation only, so you can switch control off without removing your commands. A command can also return information for Claude to use, such as a sensor reading or a picture. See [Commands](docs/guide.md#commands).
+Claude learns what each command does from its type hints and docstring, so describe units and limits there. Commands are offered only when `mode="voice_control"`; the default, `mode="voice_only"`, is conversation only, so you can switch control off without removing your commands. A command can also return information for Claude to use, such as a sensor reading or a picture. See [Commands](https://github.com/DeL1215/loqux/blob/main/docs/guide.md#commands).
 
 ### Vision
 
@@ -232,18 +229,18 @@ For anything else, please [open an issue](https://github.com/DeL1215/loqux/issue
 
 ## Documentation
 
-- [Guide](docs/guide.md): listening and stopping, commands, vision, devices, text input, online tools (MCP), config files, errors
-- [Reference](docs/reference.md): every option, decorator, and method
-- [How It Works](docs/how-it-works.md): turn detection, latency, connections, and writing your own provider
-- [Examples](examples/)
+- [Guide](https://github.com/DeL1215/loqux/blob/main/docs/guide.md): listening and stopping, commands, vision, devices, text input, online tools (MCP), config files, errors
+- [Reference](https://github.com/DeL1215/loqux/blob/main/docs/reference.md): every option, decorator, and method
+- [How It Works](https://github.com/DeL1215/loqux/blob/main/docs/how-it-works.md): turn detection, latency, connections, and writing your own provider
+- [Examples](https://github.com/DeL1215/loqux/tree/main/examples)
 
 ## Project Status
 
-Loqux is in alpha. The API may change before version 1.0.
+Loqux is in beta. The API may change before version 1.0.
 
 ## License
 
-Loqux is licensed under the [Apache License 2.0](LICENSE).
+Loqux is licensed under the [Apache License 2.0](https://github.com/DeL1215/loqux/blob/main/LICENSE).
 
 Copyright 2026 Ting-I Lu
 

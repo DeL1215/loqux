@@ -2,7 +2,7 @@
 
 All notable changes to Loqux are listed here. The project follows [Semantic Versioning](https://semver.org/); while the version is below 1.0, minor releases may change the API.
 
-## [Unreleased]
+## [0.1.0b1] - 2026-12-26
 
 ### Added
 
