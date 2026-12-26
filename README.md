@@ -59,16 +59,16 @@ Say *"go forward one meter"*. Pixel answers out loud, *"Okay, moving forward one
 
 <table>
   <tr>
-    <td width="50%" valign="top"><b>It sees</b><br>Each thing you say is sent with a picture of the moment, so it can answer questions about what is in front of it.</td>
-    <td width="50%" valign="top"><b>It acts</b><br>Typed Python functions become commands Claude can call, in the background or waiting for a result.</td>
+    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/icons/camera-dark.svg"><img src="docs/images/icons/camera-light.svg" width="20" height="20" align="absmiddle" alt=""></picture> <b>It sees</b><br>Each thing you say is sent with a picture of the moment, so it can answer questions about what is in front of it.</td>
+    <td width="50%" valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/icons/terminal-dark.svg"><img src="docs/images/icons/terminal-light.svg" width="20" height="20" align="absmiddle" alt=""></picture> <b>It acts</b><br>Typed Python functions become commands Claude can call, in the background or waiting for a result.</td>
   </tr>
   <tr>
-    <td valign="top"><b>It knows when you have finished</b><br>The speech recognition service decides from what was said, not only from a pause.</td>
-    <td valign="top"><b>It listens on your terms</b><br>All the time, or started from your own code: a button, a wake word, anything.</td>
+    <td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/icons/speech-dark.svg"><img src="docs/images/icons/speech-light.svg" width="20" height="20" align="absmiddle" alt=""></picture> <b>It knows when you have finished</b><br>The speech recognition service decides from what was said, not only from a pause.</td>
+    <td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/icons/microphone-dark.svg"><img src="docs/images/icons/microphone-light.svg" width="20" height="20" align="absmiddle" alt=""></picture> <b>It listens on your terms</b><br>All the time, or started from your own code: a button, a wake word, anything.</td>
   </tr>
   <tr>
-    <td valign="top"><b>It uses online tools</b><br>Connect remote <a href="https://modelcontextprotocol.io/">MCP</a> servers for search, weather, and other services.</td>
-    <td valign="top"><b>It speaks your language</b><br>Any language the speech services support.</td>
+    <td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/icons/plug-dark.svg"><img src="docs/images/icons/plug-light.svg" width="20" height="20" align="absmiddle" alt=""></picture> <b>It uses online tools</b><br>Connect remote <a href="https://modelcontextprotocol.io/">MCP</a> servers for search, weather, and other services.</td>
+    <td valign="top"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/images/icons/globe-dark.svg"><img src="docs/images/icons/globe-light.svg" width="20" height="20" align="absmiddle" alt=""></picture> <b>It speaks your language</b><br>Any language the speech services support.</td>
   </tr>
 </table>
 
