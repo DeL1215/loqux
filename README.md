@@ -6,6 +6,13 @@
 </p>
 
 <p align="center">
+  <b>English</b> ·
+  <a href="README.zh-TW.md">繁體中文</a> ·
+  <a href="README.zh-CN.md">简体中文</a> ·
+  <a href="README.ja.md">日本語</a>
+</p>
+
+<p align="center">
   <b>Made for robots and simple AI assistants.</b><br>
   If you can write a Python function, you can build a voice agent.
 </p>
@@ -92,7 +99,7 @@ pip install https://github.com/DeL1215/loqux/archive/refs/heads/main.zip
 ```
 
 > [!NOTE]
-> Loqux is not on PyPI yet. Until the first release, install it from GitHub as above.
+> This installs the latest version from GitHub. Loqux is not on PyPI yet.
 
 You need Python 3.11 or newer, an [Anthropic API key](https://console.anthropic.com/), and an [ElevenLabs API key](https://elevenlabs.io/app/settings/api-keys); both services charge by usage. On Linux, also run `sudo apt install libportaudio2`.
 
