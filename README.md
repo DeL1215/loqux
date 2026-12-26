@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <b>If you can write a Python function, you can build one.</b>
+  <b>If you can write a Python function, you can build a voice agent.</b>
 </p>
 
 <p align="center">
