@@ -1,0 +1,41 @@
+# The config file is optional: every key has the same name as a VoiceAgent(...) argument.
+# Devices (peripherals=Peripherals(...)) and the trigger are set in code, not here.
+# API keys do not go here; they are read from environment variables (.env):
+#   ANTHROPIC_API_KEY, ELEVENLABS_API_KEY (shared by speech recognition and synthesis), ELEVENLABS_VOICE_ID
+
+prompt: |
+  You are Pixel, a friendly and slightly playful robot assistant.
+
+mode: voice_only            # voice_only: conversation only; voice_control: Claude can also run your commands
+
+asr:
+  provider: elevenlabs
+  language: en              # omit to detect automatically
+  # secondary_languages: [zh] # other languages mixed in
+  # keyterms: [Pixel]
+  # opencc: null            # Chinese transcripts are converted to Traditional by default; null disables
+
+llm:
+  provider: anthropic
+  model: claude-haiku-5-5
+
+tts:
+  provider: elevenlabs
+  language: en              # omit to detect automatically
+  # voice_settings: { speed: 1.1 }
+
+# mcp:                      # remote MCP servers, called by Claude in the cloud
+#   - name: weather
+#     url: https://example.com/mcp
+#     token: ${WEATHER_MCP_TOKEN}
+
+# Everything below is optional; set only what you want to change
+effort: medium              # maximum thinking effort: low / medium / high / xhigh / max
+
+output:
+  filler: Let me think.     # said first when the answer takes longer than filler_after_ms; omit for none
+  # filler_after_ms: 1500
+
+# turn_detection:
+#   silence_ms: 800         # without an ASR end-of-turn signal, this much silence ends the turn
+# memory_turns: 20
