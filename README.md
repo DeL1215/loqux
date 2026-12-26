@@ -6,7 +6,8 @@
 </p>
 
 <p align="center">
-  <b>If you can write a Python function, you can build a voice agent.</b>
+  <b>Made for robots and simple AI assistants.</b><br>
+  If you can write a Python function, you can build a voice agent.
 </p>
 
 <p align="center">
@@ -22,7 +23,7 @@
   <a href="examples/"><b>Examples</b></a>
 </p>
 
-Loqux turns a microphone, a speaker, and a camera into a voice agent that can talk, see, and run your Python code. Every step streams, so it starts speaking as soon as the first sentence of its answer is ready. The models run in the cloud, so a laptop or a small single-board computer is enough.
+Give your robot a voice, or build an AI assistant for your desk. Loqux turns a microphone, a speaker, and a camera into a voice agent that can talk, see, and run your Python code. Every step streams, so it starts speaking as soon as the first sentence of its answer is ready. The models run in the cloud, so a laptop or a small single-board computer is enough.
 
 ## At a Glance
 
@@ -75,7 +76,7 @@ Claude is the brain; speech recognition and synthesis come from ElevenLabs. [How
 
 ## Why Loqux
 
-General voice AI frameworks can build almost any voice application, from phone support lines to video calls. Loqux does less, on purpose, so you get to a working voice agent fast: a few lines instead of a pipeline you assemble yourself.
+Loqux is made for one job: a robot or a simple assistant that someone talks to in person. General voice AI frameworks can build almost any voice application, from phone support lines to video calls. Loqux does less, on purpose, so you get there fast: a few lines instead of a pipeline you assemble yourself.
 
 - **No voice AI background needed.** You write a `VoiceAgent`, a prompt, and functions marked with `@agent.command`. Streaming, turn detection, reconnecting, and playback are handled for you.
 - **Runs on the device.** It uses the microphone, speaker, and camera of the computer it runs on. No media server, WebRTC room, or browser client.
